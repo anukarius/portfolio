@@ -131,147 +131,248 @@ class Component extends DCLogic {
       { src: 'images/legacy-dance-team-3.jpg', alt: 'A dancer mid-step against the sky, a dancer kneeling on a path, the full team on the lawn, and a dancer holding a hand toward the camera' }
     ];
     const IMG_GUNDAA = 'images/ureca-gundaa.jpg';
+    const IMG_COP17 = 'images/ureca-cop17.jpg';
     const PROJECTS = [
       {
         id: 'ureca', name: 'URECA', sets: 'BTP', x: 54.5, y: 49.5, icon: 'leaf',
         hero: IMG_URECA, heroAlt: 'Green Mongolian steppe with a winding dirt track leading toward a ger and hills', heroPos: '50% 45%',
-        title: 'Mongolian Grassland Carbon Readiness Assessment',
-        short: 'Is Mongolia ready for grassland carbon markets?',
-        line: 'Is Mongolia ready to run credible, scalable grassland carbon projects? A readiness assessment for project developers and policymakers, supported by the Konrad-Adenauer-Stiftung.',
+        meta: { when: '2026', scope: ['Readiness framework', 'Financial modeling', 'Policy research'], industry: ['Climate', 'Carbon markets', 'Rangelands'], type: ['Research report'] },
+        title: 'Built a framework to test whether Mongolia is ready for grassland carbon markets',
+        short: 'A readiness framework for grassland carbon markets in Mongolia',
+        line: 'A readiness assessment for project developers and policymakers, supported by the Konrad-Adenauer-Stiftung.',
         role: 'Assessment author', year: 'August 2026', place: 'Mongolia', team: 'URECA, with support from the Konrad-Adenauer-Stiftung',
-        facts: [
-          { n: '6', l: 'pillars of readiness assessed' },
-          { n: '46', l: 'criteria, each scored from 1 to 5' },
-          { n: '68.9%', l: 'of Mongolia’s rangeland is degraded' },
-          { n: '1.8 / 5', l: 'herder participation, the weakest pillar' }
+        did: 'I designed the assessment framework, built its financial model and scored Mongolia against 46 criteria.',
+        methodMap: true,
+        impactTitle: 'Result',
+        impact: [
+          'Designed a readiness framework of 6 pillars, 25 considerations and 46 criteria for project developers and policymakers',
+          'Built a financial viability model that traces carbon revenue from credits to herder income, with break-even and sensitivity tests',
+          'Scored every criterion on a 1 to 5 maturity scale against law, policy, published research and field data'
         ],
-        did: 'I wrote the readiness assessment, scoring 46 criteria across six pillars.',
-        thinking: { title: 'Building the readiness framework', intro: 'To answer one big question, I broke it down until every part could be tested against evidence and scored.', steps: [
-          { label: 'Question', t: 'Is Mongolia ready?', d: 'For credible, scalable grassland carbon projects.' },
-          { label: 'Break down', t: '6 pillars', d: 'From policy and herder participation to finance and ecology.' },
-          { label: 'Break down', t: '25 considerations', d: 'The conditions that shape each pillar.' },
-          { label: 'Test', t: '46 criteria', d: 'Each checked against law, policy, research and field data.' },
-          { label: 'Score', t: 'From 1 to 5', d: 'Absent, needs improvement, developing, proficient or advanced.' },
-          { label: 'Verdict', t: 'Readiness and next steps', d: 'What developers can do now, and what the state must still resolve.' }
-        ] },
+        resultTitle: 'Presented at COP17',
+        result: 'I presented the assessment at UNCCD COP17 in Ulaanbaatar. The full report will be published by the end of 2026.',
+        resultImg: IMG_COP17,
+        resultImgAlt: 'Anujin presenting at a podium at the House of Friendship during UNCCD COP17 in Ulaanbaatar, with the audience applauding',
+        resultImgCap: 'Presenting at the House of Friendship, UNCCD COP17, Ulaanbaatar 2026',
         links: [
           { title: 'Mongolian Herders: Nature’s Stewards on the Frontline of Climate Change', source: 'URECA', date: 'May 2026', desc: 'The story of Gundaa, a herder in Bayankhongor Province, and three decades of adapting to a changing steppe.', url: 'https://ureca.com/news/mongolian-herders-natures-stewards-on-the-frontline-of-climate-change' }
         ],
+        thinking: { title: 'My approach', intro: 'I turned one open question into a framework that could be tested, criterion by criterion, then built the money side into a model.', steps: [
+          { label: 'Problem framing', t: 'Defined the question', d: 'Is Mongolia ready for credible, scalable grassland carbon projects, and what stands in the way?' },
+          { label: 'Framework design', t: 'Split it into 6 pillars', d: 'Policy, herders, data and monitoring, finance, governance and ecology, broken into 25 considerations.' },
+          { label: 'Scoring rubric', t: 'Wrote 46 criteria', d: 'Each with a 1 to 5 maturity scale, from absent to advanced.' },
+          { label: 'Policy review', t: 'Mapped the law', d: 'National laws, programs and draft guidelines, criterion by criterion.' },
+          { label: 'Data-gap inventory', t: 'Checked the data', d: 'National datasets against what carbon standards (Verra VM0032 and VM0042) require.' },
+          { label: 'Institutional mapping', t: 'Mapped who does what', d: 'Agencies, their mandates and the data each one holds.' },
+          { label: 'Financial model', t: 'Modeled the money', d: 'A revenue waterfall from credits to herder income, tested for break-even and sensitivity.' },
+          { label: 'Synthesis', t: 'Wrote the verdict', d: 'What developers can do now, and what must still be resolved.' }
+        ] },
+        diagrams: [
+          { title: 'Why the grassland is degrading', intro: 'Four kinds of pressure push herds past what the land can carry. Because they act at once, no single fix reverses the decline.', loop: 'The pressures reinforce each other: each one makes the others harder to undo.', cycle: true, cols: [
+            { label: 'Pressures', w: 240, nodes: [
+              { t: 'Economic', d: 'Cashmere is priced by weight, and goats grew from 5.1 to 27.3 million between 1990 and 2020. Open-access grazing makes each extra animal almost free, and livestock doubles as savings.' },
+              { t: 'Social and cultural', d: 'Herd size confers status, and moving to cities raises household cash needs.' },
+              { t: 'Governance', d: 'Land governance is weak, and stocking limits aren’t enforced.' },
+              { t: 'Climate', d: 'Dzud winters come more often, each followed by restocking, while rainfall declines.' }
+            ] },
+            { label: 'Converge on', w: 200, nodes: [{ t: 'Overgrazing', d: 'Plants are grazed again before they regrow.', research: 'National herd: 54.1% above carrying capacity in 2021 (National Adaptation Plan).' }] },
+            { label: 'Result', w: 200, nodes: [{ t: 'Soil and water degrade', d: 'Less forage, less soil carbon and less herder income.', hi: true }] }
+          ] },
+          { title: 'How a carbon credit works', intro: 'One credit is one tonne of CO₂, or its equivalent, kept out of the air or removed from it. A grassland project has to pass every step before herders are paid.', cols: [
+            { label: 'Step 1', nodes: [{ t: 'Additionality', d: 'Prove the carbon benefit wouldn’t happen under business as usual: the change in grazing must be genuinely new.' }] },
+            { label: 'Step 2', nodes: [{ t: 'MRV', d: 'Measure and report against a baseline, then an independent auditor verifies it against an international standard.' }] },
+            { label: 'Step 3', nodes: [{ t: 'Issuance', d: 'A registry turns verified outcomes into numbered credits that can be held and transferred.' }] },
+            { label: 'Step 4', nodes: [{ t: 'Sale', d: 'To a company or a government offsetting emissions it hasn’t cut.' }] },
+            { label: 'Step 5', nodes: [{ t: 'Retirement', d: 'Permanently withdrawn so it can’t be resold or claimed twice.', hi: true }] }
+          ] }
+        ],
         sections: [
           { h: 'Overview', ps: [
-            'Mongolia holds 112 million hectares of grassland, some of the largest intact rangelands left in the world. Herds have grown far beyond what the land can carry, driven largely by global cashmere demand, and only 31.1% of monitored rangeland is still classified as non-degraded.',
-            'Restoring the land means herders must keep fewer animals, which costs them income in the near term. Carbon markets could close that gap by paying for verified restoration. This assessment asks whether Mongolia is ready to make that work.'
-          ] },
-          { h: 'Approach', ps: [
-            'We assessed readiness across six pillars: policy and regulation, herder participation, measurement and data infrastructure, financial viability, institutional coordination, and ecological suitability. Together they break into 25 considerations and 46 criteria, each scored against law, policy, published research and field data, from absent (1) to advanced (5).'
+            'Mongolia holds 112 million hectares of grassland, and much of it is degrading as herds outgrow what the land can carry. Carbon markets could pay herders to restore it, but only if the country is ready to run them credibly.',
+            'As the assessment’s author, I built the framework that answers that question, the financial model behind it, and scored Mongolia against it.'
           ] }
         ]
       },
       {
         id: 'ey', name: 'Ernst & Young', sets: 'B', x: 22, y: 36, icon: 'chart',
         hero: IMG_EY, heroAlt: 'Ulaanbaatar at sunset, with the curved glass Blue Sky Tower beside a busy avenue', heroPos: '50% 62%', heroCredit: 'Photo: Ch. Batzaya Photography',
-        title: 'Risk, regulation and tax advisory',
-        short: 'Risk, regulation and tax advisory in Mongolia',
+        meta: { when: '2025', scope: ['Capital markets strategy', 'Regulatory research', 'Risk benchmarking'], industry: ['Banking', 'Mining', 'Public policy'], type: ['Consulting'] },
+        title: 'Built an IPO roadmap for Mongolia’s largest banks and presented it at the Bank of Mongolia',
+        short: 'An IPO roadmap for Mongolia’s largest banks',
         line: 'Business consulting across three engagements, led by a roadmap for the IPOs of Mongolia’s domestic systemically important banks.',
         role: 'Business consulting intern', year: '2025', place: 'Mongolia', team: 'EY advisory team',
-        did: 'I took the bank IPO roadmap from desk research to final delivery, and supported two other engagements.',
-        facts: [
-          { n: '0 to 1', l: 'on the IPO roadmap, from desk research to final delivery' },
-          { n: '2', l: 'deliverables: an assessment report and legal and regulatory recommendations' },
-          { n: '20 years', l: 'of stock exchange listings researched' },
-          { n: '3', l: 'client engagements in banking and mining' }
+        did: 'I took the bank IPO roadmap from desk research to a Bank of Mongolia workshop, and supported two other engagements.',
+        impactTitle: 'Result',
+        impact: [
+          'Presented the IPO roadmap at a Bank of Mongolia workshop for the country’s largest banks',
+          'Worked on every stage, from the first research to 2 delivered reports: an assessment, and legal and regulatory recommendations',
+          'Built the analysis on 20 years of stock exchange data, peer-country valuations and an investor survey',
+          'Wrote the local peer bank benchmark in a bank-wide risk management review'
         ],
         parts: [
           { label: 'Project 1', h: 'Roadmap for systemically important bank IPOs', role: 'Full process, from desk research to final delivery',
-            p: 'A roadmap for the IPOs of Mongolia’s domestic systemically important banks and strategies for meeting banking legislation. My main project, and the one I worked on from start to finish.',
+            p: 'A roadmap for the IPOs of Mongolia’s domestic systemically important banks and strategies for meeting banking legislation.',
             steps: [
-              { label: 'Research', t: 'Learn from past bank IPOs', d: 'Desk research on their outcomes and impact, from stock exchange and banking sector data.' },
-              { label: 'Assess', t: 'Where the banks stand', d: 'How the systemically important banks measure up against banking legislation.' },
-              { label: 'Deliver', t: 'Assessment report', d: 'The first deliverable, setting out the findings.' },
-              { label: 'Recommend', t: 'Strategies for compliance', d: 'Legal and regulatory recommendations to close the gaps.' },
-              { label: 'Deliver', t: 'Final recommendations', d: 'The second deliverable, handed to the client.' }
+              { label: 'Market analysis', t: 'Mapped the stock exchange', d: '20 years of listings, capital raised and trading on the Mongolian Stock Exchange.' },
+              { label: 'Valuation benchmarking', t: 'Compared valuations', d: 'The banks’ price-to-book and price-to-earnings ratios against peer-country banks.' },
+              { label: 'Liquidity modeling', t: 'Tested index readiness', d: 'Trading value against the thresholds global index providers use.' },
+              { label: 'Investor research', t: 'Asked investors', d: 'A survey of local investors and interviews with foreign institutional investors.' },
+              { label: 'Scenario modeling', t: 'Modeled the options', d: 'Four routes to compliance, with cost–benefit and shareholding-dilution scenarios.' },
+              { label: 'Client delivery', t: 'Presented the roadmap', d: 'Two reports, then a Bank of Mongolia workshop for the largest banks.' }
             ] },
           { label: 'Project 2', h: 'Risk management review', role: 'Section on local peer banks',
-            p: 'An independent review of a major commercial bank’s enterprise risk management framework, benchmarked against Mongolian and international peers. I wrote the section comparing the bank with other Mongolian banks.',
+            p: 'An independent maturity assessment of a major commercial bank’s enterprise risk management framework, benchmarked against Mongolian and international peers.',
             steps: [
-              { label: 'Gather insights', t: 'Interview people', d: 'Conversations to understand how local peer banks manage risk in practice.' },
-              { label: 'Recommend', t: 'Turn the data into recommendations', d: 'Bringing what I collected together in the local peer banks section.' }
+              { label: 'Stakeholder interviews', t: 'Interviewed practitioners', d: 'To understand how local peer banks manage risk in practice.' },
+              { label: 'Peer benchmarking', t: 'Wrote the peer comparison', d: 'The local peer banks section, scored on the review’s maturity scale.' }
             ] },
           { label: 'Project 3', h: 'Mining tax reform', role: 'Desk research and analysis',
             p: 'A paper on tax reform options for Mongolia’s mining sector, prepared for an industry association.',
             steps: [
-              { label: 'Research', t: 'Gather the evidence', d: 'Information from reports and data sources, analyzed for the paper.' }
+              { label: 'Desk research', t: 'Built the evidence base', d: 'Reports and data sources, analyzed for the paper.' }
             ] }
+        ],
+        diagrams: [
+          { title: 'From evidence to roadmap', intro: 'Four kinds of evidence, four possible routes to compliance, each tested before it went into the roadmap.', cols: [
+            { label: 'Evidence', nodes: [
+              { t: 'Market analysis', d: '20 years of listings, capital raised and turnover on the Mongolian Stock Exchange' },
+              { t: 'Valuation benchmarks', d: 'Price-to-book and price-to-earnings against banks in peer markets' },
+              { t: 'Liquidity tests', d: 'Traded value against global index thresholds' },
+              { t: 'Investor research', d: 'A local investor survey and interviews with foreign institutions' }
+            ] },
+            { label: 'Routes to compliance', w: 180, nodes: [
+              { t: 'Domestic IPO or FPO', d: 'List, or sell more shares, on the local exchange' },
+              { t: 'International or dual listing', d: 'Reach foreign capital and investors' },
+              { t: 'Private placement or strategic investor', d: 'Sell a stake directly' },
+              { t: 'Merger or restructuring', d: 'Meet the rules through a combined entity' }
+            ] },
+            { label: 'Tested', nodes: [
+              { t: 'Cost–benefit', d: 'Time, cost and feasibility of each route' },
+              { t: 'Dilution scenarios', d: 'How each route changes existing shareholdings' }
+            ] },
+            { label: 'Delivered', nodes: [
+              { t: 'Assessment report', d: 'Where the banks stand today' },
+              { t: 'Recommendations', d: 'Legal and regulatory changes to close the gaps' }
+            ] },
+            { label: 'Presented', nodes: [{ t: 'Bank of Mongolia workshop', d: 'For the country’s largest banks', hi: true }] }
+          ] }
         ],
         sections: [
           { h: 'Overview', ps: [
-            'At EY I worked as a business consulting intern on three engagements for clients in Mongolia’s banking and mining sectors, where decisions turn on regulation, risk and long-term financial health.'
+            'As a business consulting intern at EY, I worked on three engagements for clients in Mongolia’s banking and mining sectors. On the main one, an IPO roadmap for the country’s systemically important banks, I was involved from the first piece of research to the workshop where it was presented.'
           ] }
         ]
       },
       {
         id: 'srp', name: 'Stanford Research Park', sets: 'BP', x: 40, y: 62, icon: 'building',
         hero: IMG_SRP, heroAlt: 'Aerial view of Stanford Research Park, with solar panels on low buildings among green trees and hills beyond', heroPos: '50% 60%',
-        title: 'Assessing The Hub',
-        short: 'Using event, survey and usage data to shape The Hub',
-        line: 'Analyzing feedback and usage data from The Hub, Stanford Research Park’s community space, to shape its future events, services and communication.',
-        role: 'Operations intern', year: 'Summer 2024', place: 'Stanford Research Park, Palo Alto', team: '[Who you worked with]',
-        facts: [
-          { n: '272', l: 'events analyzed, April 2022 to July 2024' },
-          { n: '15,546', l: 'registrations from 4,879 people' },
-          { n: '380', l: 'survey responses in one week' },
-          { n: '11', l: 'spaces counted every hour for five days' }
+        meta: { when: 'Summer 2024', scope: ['Mixed-methods research', 'Data analysis', 'Operations strategy'], industry: ['Real estate', 'Workplace communities'], type: ['Research'] },
+        title: 'Turned 15,546 event registrations and 380 survey responses into recommendations for The Hub’s annual operations',
+        short: 'A mixed-methods study of Stanford Research Park’s community space',
+        line: 'A mixed-methods study of The Hub, Stanford Research Park’s community space.',
+        role: 'Operations intern', year: 'Summer 2024', place: 'Stanford Research Park, Palo Alto', team: 'Stanford Research Park',
+        did: 'I ran a mixed-methods study, from interviews to data analysis in Python, and delivered recommendations for The Hub’s annual operations.',
+        impactTitle: 'Result',
+        impact: [
+          'Collected 380 survey responses in four days, from Stanford and 30 other companies in the park',
+          'Analyzed two years of event data, 272 events and 15,546 registrations from 4,879 people, in Python',
+          'Measured how 11 spaces were really used, with hourly counts over five days',
+          'Delivered recommendations for The Hub’s annual operations in three areas: programs and events, facilities and services, and communication'
         ],
-        did: 'I combined five data sources into recommendations for The Hub’s events, services and communication.',
-        thinking: { title: 'From data to recommendations', intro: 'Instead of relying on one source, I looked at The Hub from several angles and checked each finding against the others before turning it into a recommendation.', steps: [
-          { label: 'Understand', t: 'Learn the background', d: 'The original Hub proposal, past survey results and existing programs.' },
-          { label: 'Listen', t: 'Talk to people on site', d: 'Service partners at The Hub and an urban planner.' },
-          { label: 'Collect', t: 'Gather five data sources', d: 'Event registrations, a new survey, counts of how each space was used, and app and newsletter data.' },
-          { label: 'Analyze', t: 'Look for patterns', d: 'Charts in Python, plus sorting open survey answers by hand.' },
-          { label: 'Cross-check', t: 'Test findings against each other', d: 'Each pattern was checked against the other sources before it counted.' },
-          { label: 'Recommend', t: 'Turn insights into actions', d: 'Programs and events, facility and services, and communication.' }
+        thinking: { title: 'My approach', intro: 'A mixed-methods study: I listened to the people who run The Hub and the people who use it, then tested what they said against what the data showed.', steps: [
+          { label: 'Secondary research', t: 'Set the baseline', d: 'The original Hub proposal, past surveys and existing programs.' },
+          { label: 'Stakeholder interviews', t: 'Interviewed service partners', d: 'Sales, customer patterns and what they wanted to change.' },
+          { label: 'Expert interview', t: 'Consulted an urban planner', d: 'Who shaped the plan: a short survey plus hourly usage counts.' },
+          { label: 'Survey design', t: 'Ran an 8-question survey', d: '380 responses in four days.' },
+          { label: 'Behavioral observation', t: 'Counted hourly use', d: '11 spaces, every hour, for five days.' },
+          { label: 'Cohort analysis', t: 'Tracked who came back', d: '15,546 registrations in Python: repeat attendance, busiest days, and who attends by city and employer.' },
+          { label: 'Correlation analysis', t: 'Tested what drives visits', d: 'How days worked in the office relate to how often people visit The Hub.' },
+          { label: 'Triangulation', t: 'Turned it into recommendations', d: 'Only findings that held up across sources made it in.' }
         ] },
+        diagrams: [
+          { title: 'Mixed-methods design', intro: 'Two ways of listening and four ways of measuring, analyzed together and checked against each other before anything became a recommendation.', cols: [
+            { label: 'Listen', nodes: [
+              { t: 'Service partners', d: 'Stakeholder interviews on sales, customer patterns and what they wanted to change' },
+              { t: 'Urban planner', d: 'Expert interview that shaped the plan: a short survey and hourly heat-map counts' }
+            ] },
+            { label: 'Measure', nodes: [
+              { t: 'Survey', d: '380 responses in four days: 196 from Stanford, 152 from 30 other companies' },
+              { t: 'Hourly counts', d: '11 spaces, every hour from 8 am to 6 pm, for five days' },
+              { t: 'Event data', d: '272 events and 15,546 registrations, April 2022 to July 2024' },
+              { t: 'App and newsletter', d: 'Sign-ups, active users and open rates' }
+            ] },
+            { label: 'Analyze in Python', nodes: [
+              { t: 'Cohort analysis', d: 'Who came back, and how soon' },
+              { t: 'Segmentation', d: 'Attendance by city and by employer' },
+              { t: 'Correlation', d: 'Days in the office against Hub visits' },
+              { t: 'Thematic coding', d: 'Open survey answers sorted by theme' }
+            ] },
+            { label: 'Check', nodes: [{ t: 'Triangulation', d: 'Only patterns that held up across sources were kept' }] },
+            { label: 'Recommend', nodes: [{ t: 'Programs and events', hi: true }, { t: 'Facilities and services', hi: true }, { t: 'Communication', hi: true }] }
+          ] }
+        ],
         sections: [
           { h: 'Overview', ps: [
-            'The Hub hosts events and services for the people who work across Stanford Research Park. I analyzed participant feedback and attendance to find trends, areas for improvement and ways to make future events more engaging, so the Hub’s programs match what its community needs.'
-          ] },
-          { h: 'Approach', ps: [
-            'I started with the background, from the original Hub proposal to past survey results. I met the service partners who run The Hub’s food and bike services, and an urban planner who suggested a short survey and hourly counts of how each space is used. I then combined event registrations, the new survey, the usage counts, and app and newsletter data, and analyzed them together in Python.'
+            'The Hub is Stanford Research Park’s shared space, with dining, a bike shop and a calendar of events for the people who work there. As the operations intern, I set out to learn how people actually use it and what would bring them back, and turned that into recommendations for its annual operations.'
           ] }
         ]
       },
       {
         id: 'dior', name: 'UNESCO', sets: 'BP', x: 28, y: 52, icon: 'globe', color: '#B23A6B',
         hero: IMG_UNESCO, heroAlt: 'A woman weaving colorful threads on a backstrap loom outside an adobe house', heroPos: '50% 55%',
-        title: 'Adore the Hands',
+        meta: { when: 'Nov 2026 – Feb 2027', scope: ['Field research', 'Fair pricing', 'Brand partnerships'], industry: ['Fashion and craft', 'Social impact'], type: ['Social venture'] },
+        title: 'Leading a five-person team to build a fair market for women artisans in the Ecuadorian Andes',
         short: 'Fair income for women artisans in the Ecuadorian Andes',
         line: 'Helping the women artisans of Pucará Grande, Ecuador, earn a fair, steady income from their craft, so young people choose to learn it.',
         role: 'Project lead', year: '2026–2027', place: 'Pucará Grande, Ecuador', team: 'Tamia, Isha, Mibu and Caroline',
-        facts: [
-          { n: '10', l: 'women artisans to start' },
-          { n: '300', l: 'Kichwa families in the community' },
-          { n: '3,200 m', l: 'up in the Andes' },
-          { n: '$5', l: 'what buyers offer for a shikra bag' }
+        did: 'I lead a team of five, from root cause interviews to a plan for the first fair orders.',
+        impactTitle: 'Expected result',
+        impact: [
+          'Skills profiles for 10 women artisans, as a baseline to measure our impact',
+          'A fair price for every piece, built from hours, materials and a living wage',
+          '5 partners contacted, 2 brands pitched and 1 fair agreement signed by February 2027',
+          'Pay above the $5 a shikra bag that buyers offer today'
         ],
-        did: 'I led a team of five, from root cause interviews to a plan for the first fair orders.',
-        thinking: { title: 'Root cause analysis', intro: 'We asked “why?” step by step, starting from the problem the community named and using four interviews in Pucará Grande, until we reached a cause we could act on.', steps: [
-          { label: 'The problem', t: 'The knowledge may end with this generation', d: 'Most artisans are 65 to 85.' },
-          { label: 'Why?', t: 'Fewer people weave, and young people leave', d: 'They see their mothers work hard for little pay, and leaving looks like the only way to earn.' },
-          { label: 'Why?', t: 'It doesn’t pay enough to be worth the hours', d: 'Young people weigh it against studying, working or leaving.' },
-          { label: 'Why?', t: 'No contracts, and too little demand', d: 'Buyers set the price, and without steady orders artisans can’t risk making stock.' },
-          { label: 'Why?', t: 'Informal work, and buyers can’t find them', d: 'No minimum wage covers pay per piece, and they sell by word of mouth.' },
-          { label: 'Core problem', t: 'Handicrafts have no fair market', d: 'Artisans spend hours on a piece and can’t sell it at a fair price.' }
+        thinking: { title: 'My approach', intro: 'We started from the artisans’ own words and asked “why?” until we reached a cause we could act on, then chose the actions that would move it most.', steps: [
+          { label: 'In-depth interviews', t: 'Listened to four artisans', d: 'Aged 30 to 85, in Pucará Grande, in November 2026.' },
+          { label: 'Root cause analysis', t: 'Asked “why?” five times', d: 'From “the knowledge may end with this generation” to its core cause.' },
+          { label: 'Prioritization matrix', t: 'Chose 3 of 8 actions', d: 'Mapped by impact and feasibility: fair prices, direct orders, fair agreements.' },
+          { label: 'Pricing model', t: 'Priced each piece fairly', d: 'From hours, materials and a living wage, against what weavers earn nearby.' },
+          { label: 'Partner outreach', t: 'Connected to brands', d: 'Through the Ethical Fashion Initiative and UNDP.' },
+          { label: 'Pilot and measure', t: 'First fair orders', d: 'Deliver, measure pay, then hand the work to the community.' }
         ] },
+        diagrams: [
+          { title: 'Root cause analysis', intro: 'We asked “why?” step by step, using four interviews in Pucará Grande in November 2026, until we reached a cause we could act on.', vertical: true, legend: true,
+            loop: 'The cycle repeats: fewer artisans, even less market.', cycle: true,
+            statement: 'Kisapincha’s women artisans have no fair market for their craft, so it doesn’t pay enough to be worth passing on, and the knowledge may end with this generation. Crafts across Latin America face the same gap, and Kisapincha is where we start.',
+            cols: [
+            { label: 'The problem', nodes: [
+              { t: 'The knowledge may end with this generation', insight: 'Most artisans are 65 to 85.', quotes: [{ q: 'We do not want it to remain only as a memory of us.', who: 'Manuela, 85' }] }
+            ] },
+            { label: 'Why?', nodes: [
+              { t: 'Fewer people still weave', insight: 'Young people see their mothers work hard for little pay, so they don’t learn.', quotes: [{ q: 'Handicraft is seen as something older people do.', who: 'Estefanía, 30' }] },
+              { t: 'Young people leave', insight: 'Leaving looks like the only way to earn.', quotes: [{ q: 'Young people now only want to migrate because there is no work.', who: 'Alfonso, 50' }] }
+            ] },
+            { label: 'Why?', nodes: [
+              { t: 'It doesn’t pay enough to be worth the hours', insight: 'For young people, the question is: is this worth my time, compared with studying, working or leaving?', quotes: [{ q: 'Handicraft is a way of generating additional income.', who: 'Juana, 56' }, { q: '…cannot sell it at an adequate price, it is hard for them to want to continue.', who: 'Manuela, 85' }] }
+            ] },
+            { label: 'Why?', nodes: [
+              { t: 'No contract or protection', insight: 'Buyers set the price, and artisans accept it.', quotes: [{ q: 'One ends up accepting because one needs to sell.', who: 'Manuela, 85' }] },
+              { t: 'Too little demand', insight: 'Without steady orders, they can’t risk making stock.', quotes: [{ q: 'We do not have orders all the time.', who: 'Juana, 56' }] }
+            ] },
+            { label: 'Why?', nodes: [
+              { t: 'They work informally, outside labour law', research: 'Isha’s research: no minimum wage covers artisans paid per piece.' },
+              { t: 'Buyers who value handmade can’t find them', insight: 'They speak Kichwa and Spanish and sell by word of mouth.', quotes: [{ q: 'Not only selling among ourselves or to the same people as always.', who: 'Estefanía, 30' }] }
+            ] },
+            { label: 'Core problem', nodes: [
+              { t: 'Handicrafts are undervalued and have no fair market', insight: 'Artisans spend hours on a piece and can’t sell it at a fair price.', quotes: [{ q: 'They want to pay us 5 dollars for a shikra.', who: 'Alfonso, 50' }, { q: '…because it is made by a person from the community it has to be cheap.', who: 'Alfonso, 50' }], research: 'Mibu’s research: weavers in Cuenca earn about $300 a month.', hi: true }
+            ] }
+          ] }
+        ],
         sections: [
           { h: 'Overview', ps: [
-            'In Pucará Grande, most artisans are between 65 and 85. Young people watch their mothers work hard for little pay, so they leave instead of learning the craft, and the knowledge may end with this generation.'
-          ] },
-          { h: 'The core problem', ps: [
-            'We asked “why?” step by step across four interviews with artisans. The answer kept coming back to one cause: handicrafts have no fair market. Buyers set the price, there are no contracts or steady orders, artisans work outside labour law, and buyers who value handmade work can’t find them.'
-          ] },
-          { h: 'Our plan', ps: [
-            'We focus on three actions that are high impact and feasible in our time: a fair price for every piece, based on hours, materials and a living wage; direct orders from brands, working with the Ethical Fashion Initiative and UNDP; and formal agreements with those brands.',
-            'Over three months we go from listening to the first fair orders, aiming for one signed agreement and pay above $5 a shikra. Then we hand the work to the community and replicate the model with Indigenous craft communities in Mexico, Guatemala and Peru.'
+            'In Pucará Grande, most artisans are between 65 and 85. Young people watch their mothers work hard for little pay, so they leave instead of learning the craft, and the knowledge may end with this generation.',
+            'As project lead, I guide our team of five from research to a working fair market, starting with 10 artisans.'
           ] }
         ]
       }
@@ -313,10 +414,15 @@ class Component extends DCLogic {
       const cur = this.state.locked;
       this.setState({ locked: cur && cur.kind === 'region' && cur.id === r ? null : { kind: 'region', id: r } });
     };
-    const openProject = (id) => { this.setState({ screen: id, hProject: null, hRegion: null }); top(); };
+    // Remember where a project was opened from, so Back returns there (the homepage or the Projects page).
+    const openProject = (id) => {
+      const inProject = PROJECTS.some((p) => p.id === this.state.screen);
+      const from = inProject ? (this.state.from || 'home') : (this.state.screen === 'projects' ? 'projects' : 'home');
+      this.setState({ screen: id, from, hProject: null, hRegion: null }); top();
+    };
     const goHome = () => { this.setState({ screen: 'home', locked: null, hRegion: null, hProject: null }); top(); };
     // Back returns to the home screen as it was, with the same field still open.
-    const goBack = () => { this.setState({ screen: 'home', hRegion: null, hProject: null, hCell: null }); top(); };
+    const goBack = () => { this.setState({ screen: this.state.from === 'projects' ? 'projects' : 'home', hRegion: null, hProject: null, hCell: null }); top(); };
     const goAbout = () => { this.setState({ screen: 'about' }); top(); };
 
     const hover = st.hProject ? { kind: 'project', id: st.hProject } : (st.hRegion ? { kind: 'region', id: st.hRegion } : null);
@@ -525,7 +631,42 @@ class Component extends DCLogic {
       'Core problem': 'target',
       'Scope': 'target',
       'Plan': 'flag',
-      'Benchmark': 'bars'
+      'Benchmark': 'bars',
+      'Secondary research': 'search',
+      'Stakeholder interviews': 'talk',
+      'Expert interview': 'talk',
+      'Survey design': 'doc',
+      'Behavioral observation': 'stack',
+      'Data analysis': 'bars',
+      'Triangulation': 'swap',
+      'Synthesis': 'bulb',
+      'In-depth interviews': 'talk',
+      'Root cause analysis': 'question',
+      'Prioritization matrix': 'grid',
+      'Partner outreach': 'talk',
+      'Pilot and measure': 'flag',
+      'Problem framing': 'question',
+      'Framework design': 'grid',
+      'Scoring rubric': 'check',
+      'Policy review': 'book',
+      'Evidence scoring': 'bars',
+      'Gap analysis': 'check',
+      'Report writing': 'doc',
+      'Recommendations': 'bulb',
+      'Client delivery': 'doc',
+      'Peer benchmarking': 'bars',
+      'Desk research': 'search',
+      'Data-gap inventory': 'check',
+      'Institutional mapping': 'grid',
+      'Financial model': 'bars',
+      'Market analysis': 'bars',
+      'Valuation benchmarking': 'bars',
+      'Liquidity modeling': 'swap',
+      'Investor research': 'talk',
+      'Scenario modeling': 'grid',
+      'Cohort analysis': 'stack',
+      'Correlation analysis': 'swap',
+      'Pricing model': 'stack'
     };
     const stepIcon = (label) => pixPath(STEP_PIX[STEP_ICON_FOR[label]] || STEP_PIX.target);
     // When an overlap is open, its name appears beside the diagram, between its two labels,
@@ -575,16 +716,16 @@ class Component extends DCLogic {
     const PW = 28, PH = 36;
     // Features that open a section under the portrait: Expression shows photographs, What I love shows
     // the insights, Learning shows the classes.
-    const BELOW = ['mouth', 'heart', 'hands'];
+    const BELOW = ['mouth', 'heart', 'hands', 'nose'];
     const ABOUT = [
       { id: 'sys', part: 'Brain', title: 'Systems thinking', color: '#1A8FDB',
-        body: 'Mapping the whole system leads to a better long-term mission.' },
+        body: 'Mapping the whole system before I design.' },
       { id: 'des', part: 'Brain', title: 'Design thinking', color: '#E63B57',
         body: 'Designing with people, for people, and with purpose.' },
       { id: 'eyes', part: 'Eyes', title: 'My vision', color: '#7A4A2B',
         body: 'To build responsible, lasting business models for climate and livelihoods.' },
       { id: 'nose', part: 'Nose', title: 'Curiosity', color: '#D9822B',
-        body: 'Next, I want to learn how carbon pricing and climate-beneficial fiber can create lasting value.' },
+        body: 'Here are the things I want to learn more about.' },
       { id: 'mouth', part: 'Mouth', title: 'Expression', color: '#B23A6B',
         body: 'I share what I experience through writing and photography.' },
       { id: 'heart', part: 'Heart', title: 'What I love', color: '#D7263D',
@@ -744,19 +885,77 @@ class Component extends DCLogic {
       } else if (!complete && cell.skel) {
         col = hex(cell.skel);
       } else {
-        return { c: 'rgba(255,255,255,0)', d: complete ? Math.floor(i / PW) * 35 : 0 };
+        return { c: 'rgba(255,255,255,0)', d: complete ? Math.floor(i / PW) * 35 : 0, cls: '' };
       }
       if (aboutFocus && !complete && cell.part !== aboutFocus) col = mix(col, [255, 255, 255], 0.6);
-      return { c: css(col), d };
+      const BUMP = { heart: 'bump-beat', hands: 'bump-wave' };
+      const cls = cell.part && st.bump === cell.part ? (BUMP[cell.part] || 'bump-jump') : '';
+      return { c: css(col), d, cls };
     });
+    // After Expression, What I love or Learning is clicked, glide down to the section it opened.
+    const showBelow = () => setTimeout(() => {
+      try {
+        const el = document.querySelector('[data-below]');
+        if (!el) return;
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const top = el.getBoundingClientRect().top;
+        const view = window.innerHeight || 800;
+        // Already in view: leave the page where it is, so the click and the change stay visible.
+        if (top < view - 200) return;
+        // Otherwise glide down just far enough for the section's title to show near the bottom.
+        window.scrollBy({ top: top - view + 260, behavior: reduce ? 'auto' : 'smooth' });
+      } catch (e) {}
+    }, 350);
     const reveal = (part) => {
       const done = this.state.revealed || [];
-      if (!part || done.includes(part)) return;
+      if (!part) return;
+      if (done.includes(part)) {
+        // Clicking a filled-in feature again takes it back to the skeleton and closes its section.
+        this.setState({ revealed: done.filter((p) => p !== part), aboutSel: null, aboutBelow: this.state.aboutBelow === part ? null : this.state.aboutBelow, bump: null });
+        return;
+      }
       const next = [...done, part];
+      clearTimeout(this._bumpTimer);
+      this._bumpTimer = setTimeout(() => this.setState({ bump: null }), 950);
       // The last feature completes the portrait: clear the selection so the whole picture shows at full color.
-      if (ABOUT.every((ab) => next.includes(ab.id))) this.setState({ revealed: next, aboutSel: null, aboutHi: null, aboutBelow: null });
-      else this.setState({ revealed: next });
+      if (ABOUT.every((ab) => next.includes(ab.id))) this.setState({ revealed: next, aboutSel: null, aboutHi: null, aboutBelow: null, bump: part });
+      else this.setState({ revealed: next, bump: part });
     };
+    // Clicking a feature:
+    //  - not filled in yet: fill it in, give it its little move, and open its section if it has one;
+    //    the seventh feature completes the portrait and opens Curiosity, the learning list;
+    //  - filled in, with a section that isn't showing: show that section;
+    //  - otherwise: take it back to skeleton.
+    const clickFeature = (part) => {
+      const s0 = this.state;
+      const done = s0.revealed || [];
+      const hasBelow = BELOW.includes(part);
+      const bumpSoon = () => { clearTimeout(this._bumpTimer); this._bumpTimer = setTimeout(() => this.setState({ bump: null }), 950); };
+      if (!done.includes(part)) {
+        const next = [...done, part];
+        const isComplete = ABOUT.every((ab) => next.includes(ab.id));
+        this.setState({
+          revealed: next, bump: part,
+          aboutSel: isComplete ? null : part,
+          aboutHi: isComplete ? null : s0.aboutHi,
+          aboutBelow: isComplete ? 'nose' : (hasBelow ? part : s0.aboutBelow)
+        });
+        bumpSoon();
+        if (isComplete || hasBelow) showBelow();
+      } else if (hasBelow && s0.aboutBelow !== part) {
+        this.setState({ aboutBelow: part, aboutSel: part, bump: part });
+        bumpSoon();
+        showBelow();
+      } else {
+        this.setState({ revealed: done.filter((x) => x !== part), aboutSel: null, aboutBelow: s0.aboutBelow === part ? null : s0.aboutBelow, bump: null });
+      }
+    };
+    const markTip = (key, val) => {
+      const has = !!String(val || '').trim();
+      const cur = this.state.tipFilled || {};
+      if (!!cur[key] !== has) this.setState({ tipFilled: { ...cur, [key]: has } });
+    };
+    const startOver = () => { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} this.setState({ revealed: [], aboutSel: null, aboutHi: null, aboutBelow: null, bump: null, flipped: {} }); };
     const portraitAt = (e) => {
       const r = e.currentTarget.getBoundingClientRect();
       const x = Math.floor((e.clientX - r.left) / r.width * PW), y = Math.floor((e.clientY - r.top) / r.height * PH);
@@ -771,7 +970,7 @@ class Component extends DCLogic {
     const onPortraitClick = (e) => {
       if (e.detail === 0) return;
       const part = portraitAt(e);
-      if (part) { this.setState(BELOW.includes(part) ? { aboutSel: part, aboutBelow: part } : { aboutSel: part }); reveal(part); }
+      if (part) clickFeature(part);
     };
     // Callout layout in a 1000 by 520 frame: the portrait fills the middle, cards sit on both sides,
     // and a line runs from each card to its feature on the portrait.
@@ -801,6 +1000,9 @@ class Component extends DCLogic {
         open,
         expanded: open ? 'true' : 'false',
         weight: open || st.aboutHi === ab.id ? '600' : '400',
+        sq: revealed.includes(ab.id) || complete ? ab.color : '#D9D9D9',
+        partColor: revealed.includes(ab.id) || complete ? '#5f5f5f' : '#a3a3a3',
+        titleColor: revealed.includes(ab.id) || complete ? '#000' : (st.aboutHi === ab.id ? '#555' : '#9a9a9a'),
         hasList: !!(ab.list && ab.list.length),
         listText: (ab.list || []).join(', '),
         top: (CALLOUT[ab.id].top / 520 * 100).toFixed(2),
@@ -813,7 +1015,7 @@ class Component extends DCLogic {
         projects: (ab.projects || []).map((pj) => ({ n: pj.n, linked: !!pj.id, plain: !pj.id, open: () => { if (pj.id) openProject(pj.id); } })),
         enter: () => { if (this.state.aboutHi !== ab.id) this.setState({ aboutHi: ab.id }); },
         leave: () => this.setState({ aboutHi: null }),
-        pick: () => { this.setState(BELOW.includes(ab.id) ? { aboutSel: this.state.aboutSel === ab.id ? null : ab.id, aboutBelow: ab.id } : { aboutSel: this.state.aboutSel === ab.id ? null : ab.id }); reveal(ab.id); }
+        pick: () => clickFeature(ab.id)
       };
     });
 
@@ -832,28 +1034,28 @@ class Component extends DCLogic {
     const FLASH = [
       { id: 'need', title: 'Understand the real need', accent: '#1A8FDB', pal: { 1: '#BFDDF5', 2: '#1A8FDB', 3: '#4FA9E8' },
         desc: 'Look past what people ask for to the need underneath.',
-        example: 'Commuters didn’t want a tastier milkshake. They wanted something to last a long, boring drive.' },
+        example: 'A fast-food chain found that people bought milkshakes in the morning to stay full on long drives. So it made the shake thicker, not tastier.' },
       { id: 'far', title: 'Borrow from far away', accent: '#16A043', pal: { 1: '#16A043', 2: '#93D27A', 3: '#2b2b2b' },
         desc: 'Your problem may already be solved in another field.',
-        example: 'Japan’s bullet train lost its tunnel boom when engineers copied the kingfisher’s beak.' },
+        example: 'Japan’s bullet train boomed loudly leaving tunnels. Engineers reshaped its nose like a kingfisher’s beak, which enters water with barely a splash.' },
       { id: 'edges', title: 'Learn from the edges', accent: '#E63B57', pal: { 1: '#E63B57', 2: '#BDBDBD', 3: '#F7A6B6' },
         desc: 'Study extreme users, because their needs are easier to see.',
-        example: 'Curb cuts made for wheelchair users now help strollers, suitcases and skateboards too.' },
+        example: 'Sidewalk ramps were built for wheelchair users. Now parents with strollers, travelers with suitcases and skateboarders use them every day.' },
       { id: 'gap', title: 'Mind the say–do gap', accent: '#D9822B', pal: { 1: '#D9822B', 2: '#2b2b2b', 3: '#F2C230' },
         desc: 'Watch what people do, not just what they say.',
-        example: 'Shoppers said price mattered most, then chose cooling devices by brand and looks.' },
+        example: 'Shoppers told researchers that price mattered most when buying a cooler. But when researchers watched them shop, they chose by brand and looks.' },
       { id: 'rules', title: 'Rule maker, rule breaker', accent: '#7B4DFF', pal: { 1: '#D9CCFF', 2: '#7B4DFF', 3: '#E63B57' },
         desc: 'List the unspoken rules, then break them.',
-        example: 'Break every rule of a hotel and you get something like Airbnb.' },
+        example: 'Hotels follow unspoken rules, like a front desk and one building. Airbnb broke them by letting travelers stay in other people’s homes.' },
       { id: 'remix', title: 'Remix at the edge', accent: '#B23A6B', pal: { 1: '#F7A6B6', 2: '#8DC4F0', 3: '#B23A6B' },
         desc: 'Mash your idea up with a completely different world.',
-        example: 'HIV prevention met the beauty industry: medicine hidden in cases that look like lipstick.' },
+        example: 'People skipped HIV prevention pills because carrying them felt awkward. Designers borrowed from beauty products and hid the pills in a lipstick-like case.' },
       { id: 'scrappy', title: 'Get scrappy', accent: '#C9962B', pal: { 1: '#C9962B', 2: '#E8D3A3', 3: '#2b2b2b' },
         desc: 'Make the roughest version fast, and learn from it.',
-        example: 'A one-day cardboard cutout taught a Sesame Street team more than months of specs.' },
+        example: 'Instead of planning a kids’ app for months, a team at Sesame Street built a cardboard version in one day and tested it with kids.' },
       { id: 'reframe', title: 'Reframe the question', accent: '#2FA6F2', pal: { 1: '#1A8FDB', 2: '#E63B57', 3: '#F2C230' },
         desc: 'Ask why to find the real need, then how to meet it.',
-        example: '“Sell life insurance to millennials” became a coffee shop and supper club for grownups.' }
+        example: 'Asked to sell life insurance to young adults, a team asked why they’d want it. The answer was a café and supper club for learning about money.' }
     ];
     const DRAW = {
       need: { fill: 'M30 32 L90 32 L104 54 L80 74 L40 74 L16 54 Z', line: 'M4 32 H116 M46 32 L60 12 L74 32' },
@@ -894,7 +1096,7 @@ class Component extends DCLogic {
     const insights = [];
     flashcards.forEach((fc, n) => {
       insights.push(fc);
-      if (n % 2 === 1 && quotes[(n - 1) / 2]) insights.push({ ...quotes[(n - 1) / 2], isCard: false, isQuote: true });
+      if (n % 2 === 1 && quotes[(n - 1) / 2]) insights.push({ ...quotes[(n - 1) / 2], isCard: false, isQuote: true, tilt: ((n - 1) / 2) % 2 === 0 ? -1.2 : 1.1 });
     });
 
     const pointRegion = (e) => {
@@ -928,7 +1130,10 @@ class Component extends DCLogic {
     const navItems = [
       { name: 'Home', key: 'home', go: goHome },
       { name: 'About me', key: 'about', go: goAbout }
-    ].map((n) => ({ ...n, color: n.key === screenKey ? '#000' : '#5f5f5f', deco: n.key === screenKey ? 'underline' : 'none' }));
+    ].map((n, i) => {
+      const on = n.key === screenKey || (n.key === 'projects' && screenKey === 'project');
+      return { ...n, sep: i > 0, color: on ? '#000' : '#5f5f5f', deco: on ? 'underline' : 'none' };
+    });
 
     return {
       navItems, goHome, goBack,
@@ -950,7 +1155,10 @@ class Component extends DCLogic {
       },
       showHome: st.screen === 'home',
       showAboutPage: st.screen === 'about',
-      portrait, aboutRows, aboutLines, onPortraitMove, onPortraitLeave, onPortraitClick, flashcards, quotes, insights,
+      portrait, aboutRows, aboutLines, onPortraitMove, onPortraitLeave, onPortraitClick, startOver,
+      knowPct: String(Math.round(ABOUT.filter((ab) => (st.revealed || []).includes(ab.id)).length / ABOUT.length * 100)),
+      knowSegs: ABOUT.map((ab) => ({ color: (st.revealed || []).includes(ab.id) ? ab.color : '#E6E6E6' })),
+      canStartOver: (st.revealed || []).length > 0, flashcards, quotes, insights,
       contactLinks: [
         { label: 'Email', value: 'anujin@stanford.edu', href: 'mailto:anujin@stanford.edu' },
         { label: 'LinkedIn', value: 'Anujin Naranbaatar', href: 'https://www.linkedin.com/in/anujin-naranbaatar-78569325b/' }
@@ -958,6 +1166,87 @@ class Component extends DCLogic {
       belowInsights: st.aboutBelow === 'heart',
       belowPhotos: st.aboutBelow === 'mouth',
       belowLearning: st.aboutBelow === 'hands',
+      belowCuriosity: st.aboutBelow === 'nose',
+      // Tips from visitors. With TIP_ENDPOINT set (the live site), each tip becomes a row in the Portfolio tips
+      // Google Sheet; without it, the visitor's email app opens with the tip already written.
+      // Which blanks have something in them; each one lights up its part of the sentence.
+      onTipName: (e) => { this._tipName = e.target.value; markTip('name', e.target.value); },
+      onTipInput: (e) => { this._tip = e.target.value; markTip('topic', e.target.value); if (this.state.tipMsg) this.setState({ tipMsg: '' }); },
+      onTipKind: (e) => { this._tipKind = e.target.value; markTip('kind', e.target.value); },
+      onTipLink: (e) => { this._tipLink = e.target.value; markTip('link', e.target.value); },
+      onTipEmail: (e) => { this._tipEmail = e.target.value; markTip('email', e.target.value); },
+      tipSegs: (() => {
+        const filled = st.tipFilled || {};
+        const STOPS = ['#E8A317', '#F26B1D', '#E63B57', '#C2378E', '#7B4DFF', '#1A8FDB'].map(hex);
+        const at = (t) => {
+          const x = Math.max(0, Math.min(1, t)) * (STOPS.length - 1);
+          const i = Math.min(STOPS.length - 2, Math.floor(x));
+          return css(mix(STOPS[i], STOPS[i + 1], x - i));
+        };
+        // [text or blank, start and end of its stretch of the gradient, which blank lights it]
+        const PARTS = [
+          ['My name is ', 0.0, 0.16, 'name'], ['#name', 0.19],
+          [' and I think you should learn about ', 0.22, 0.42, 'topic'], ['#topic', 0.45], ['.', 0.47, 0.47, 'topic'],
+          [' A good place to start is ', 0.52, 0.66, 'kind'], ['#kind', 0.69], [': ', 0.71, 0.71, 'kind'], ['#link', 0.75], ['.', 0.78, 0.78, 'link'],
+          [' You can reach me at ', 0.82, 0.95, 'email'], ['#email', 0.98], ['.', 1, 1, 'email']
+        ];
+        const out = [];
+        PARTS.forEach(([txt, t0, t1, key]) => {
+          if (txt[0] === '#') {
+            const k = txt.slice(1);
+            const c = at(t0);
+            out.push({ isText: false, isName: k === 'name', isTopic: k === 'topic', isKind: k === 'kind', isLink: k === 'link', isEmail: k === 'email',
+              c, t: '', color: '', delay: 0,
+              kindColor: filled.kind ? c : '#a8a8a8', kindWeight: filled.kind ? '600' : '400', kindLine: filled.kind ? '2.5px solid ' + c : '1.5px solid #2b2b2b' });
+            return;
+          }
+          const words = txt.match(/\s*\S+\s*|\s+/g) || [txt];
+          words.forEach((w, n) => {
+            const t = words.length > 1 ? t0 + (t1 - t0) * (n / (words.length - 1)) : t0;
+            out.push({ isText: true, isName: false, isTopic: false, isKind: false, isLink: false, isEmail: false, t: w,
+              color: filled[key] ? at(t) : '#222', delay: filled[key] ? n * 45 : 0, c: '', kindColor: '', kindWeight: '', kindLine: '' });
+          });
+        });
+        return out;
+      })(),
+      sendTip: () => {
+        if (this.state.tipSent || this.state.tipSending) return;
+        const name = (this._tipName || '').trim();
+        const topic = (this._tip || '').trim();
+        const kind = this._tipKind || '';
+        const link = (this._tipLink || '').trim();
+        const email = (this._tipEmail || '').trim();
+        if (!topic) { this.setState({ tipMsg: 'oop it is empty :(', tipOk: false }); return; }
+        // The Google Apps Script web app that adds each tip as a row in the Portfolio tips sheet.
+        const TIP_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxGfJ1LjpIU-TXBlmb_5wZyFlrUHArfLA1vn3Rb40GipRO7i8pD_YW5g0qVUkkvijqP7g/exec';
+        // After "Sent", the blanks clear so the next tip can go in.
+        const clearForm = () => {
+          ['tip-name', 'tip-topic', 'tip-link', 'tip-email', 'tip-kind'].forEach((id) => { const el = document.getElementById(id); if (el) el.value = ''; });
+          this._tipName = this._tip = this._tipKind = this._tipLink = this._tipEmail = '';
+          this.setState({ tipSent: false, tipFilled: {} });
+        };
+        const done = () => {
+          this.setState({ tipSending: false, tipSent: true, tipMsg: '' });
+          clearTimeout(this._tipTimer);
+          this._tipTimer = setTimeout(clearForm, 2600);
+        };
+        if (!TIP_ENDPOINT) { done(); return; }
+        this.setState({ tipSending: true, tipMsg: '' });
+        fetch(TIP_ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ name, topic, kind, link, email }) })
+          .then(done)
+          .catch(() => {
+            // Previews inside Claude can't reach Google, so point people to the live site there.
+            let live = false;
+            try { live = /(^|\.)anujin\.space$/.test(window.location.hostname); } catch (e) {}
+            this.setState({ tipSending: false, tipOk: false, tipMsg: live ? 'That didn’t go through. Please try again.' : 'Tips can only be sent from anujin.space. Visit it there to send me one :)' });
+          });
+      },
+      tipBtnLabel: st.tipSent ? 'Sent. Thank you!' : st.tipSending ? 'Sending…' : 'Send it to me',
+      tipBtnBg: st.tipSent ? '#16A043' : '#2b2b2b',
+      tipMsgShow: !!st.tipMsg,
+      tipMsg: st.tipMsg || '',
+      tipMsgColor: st.tipOk === false ? '#B3261E' : '#2b6a3a',
+      todoItems: ['Carbon pricing and credits', 'Climate-beneficial fiber', 'Consumer psychology in luxury retail', 'Measuring social impact', 'Natural assets', 'The best way to advocate for an idea', 'How to make something good addictive'].map((t) => ({ t })),
       lumiSingles: LUMI.map((ph, n) => ({ ...ph, n })).filter((ph) => !ph.wide).map((ph) => ({ ...ph, open: () => this.setState({ lightbox: ph.n }) })),
       lumiWide: LUMI.map((ph, n) => ({ ...ph, n })).filter((ph) => ph.wide).map((ph) => ({ ...ph, open: () => this.setState({ lightbox: ph.n }) })),
       // A loose, collage-like arrangement: each photo gets its own width, offset and drop.
@@ -1039,13 +1328,85 @@ class Component extends DCLogic {
       pageHasCredit: !!(pageProject && pageProject.heroCredit),
       pageHeroCredit: pageProject && pageProject.heroCredit ? pageProject.heroCredit : '',
       pageRole: pageProject ? pageProject.role : '',
+      pageMeta: pageProject && pageProject.meta ? [
+        { label: 'Role', items: [pageProject.role, pageProject.meta.when] },
+        { label: 'Scope', items: pageProject.meta.scope },
+        { label: 'Industry', items: pageProject.meta.industry },
+        { label: 'Type', items: pageProject.meta.type }
+      ] : [],
       pageYear: pageProject ? pageProject.year : '',
       pagePlace: pageProject ? pageProject.place : '',
       pageTeam: pageProject ? pageProject.team : '',
-      pageFacts: pageProject ? pageProject.facts : [],
-      hasFacts: !!(pageProject && pageProject.facts.length),
+      pageFacts: pageProject && pageProject.facts ? pageProject.facts : [],
+      hasFacts: !!(pageProject && pageProject.facts && pageProject.facts.length),
       pageOverview: pageProject ? pageProject.sections.slice(0, 1) : [],
       pageSections: pageProject ? pageProject.sections.slice(1) : [],
+      hasImpact: !!(pageProject && pageProject.impact && pageProject.impact.length),
+      impactTitle: pageProject && pageProject.impactTitle ? pageProject.impactTitle : 'Result',
+      pageImpact: pageProject && pageProject.impact ? pageProject.impact.map((text) => ({ text, color: pageProject.color || markerColor(pageProject.sets) })) : [],
+      hasResult: !!(pageProject && pageProject.result),
+      resultTitle: pageProject && pageProject.resultTitle ? pageProject.resultTitle : 'Result',
+      pageResult: pageProject && pageProject.result ? pageProject.result : '',
+      resultHasImg: !!(pageProject && pageProject.resultImg),
+      resultImg: pageProject && pageProject.resultImg ? pageProject.resultImg : '',
+      resultImgAlt: pageProject && pageProject.resultImgAlt ? pageProject.resultImgAlt : '',
+      resultImgCap: pageProject && pageProject.resultImgCap ? pageProject.resultImgCap : '',
+      hasMethodMap: !!(pageProject && pageProject.methodMap),
+      // Each project's own diagram, drawn as simple boxes and arrows in the project's color.
+      pageDiagrams: (() => {
+        if (!pageProject || !pageProject.diagrams) return [];
+        const accentHex = pageProject.color ? hex(pageProject.color) : (() => { const ks = pageProject.sets.split(''); return ks.length === 3 ? hex('#009551') : ks.length === 1 ? hex(LABEL_HEX[ks[0]]) : mix(blend(ks.map((k) => hex(LABEL_HEX[k])), [0.5, 0.5]), [0, 0, 0], 0.12); })();
+        const accent = css(accentHex);
+        const soft = css(mix(accentHex, [255, 255, 255], 0.55));
+        const tint = css(mix(accentHex, [255, 255, 255], 0.92));
+        const mark = css(mix(accentHex, [255, 255, 255], 0.72));
+        const quoteBg = css(mix(accentHex, [255, 255, 255], 0.9));
+        const hiTitle = css(mix(accentHex, [0, 0, 0], 0.25));
+        return pageProject.diagrams.map((dg) => {
+          const cols = dg.cols.map((col, n) => ({
+            label: col.label, w: col.w || (dg.cols.length >= 6 ? 130 : 150), arrow: n > 0, accent,
+            nodes: col.nodes.map((nd) => ({
+              t: nd.t, d: nd.d || '', hasD: !!nd.d,
+              insight: nd.insight || '', hasInsight: !!nd.insight, mark,
+              quotes: nd.quotes || [], qbg: quoteBg,
+              research: nd.research || '', hasResearch: !!nd.research,
+              bg: nd.hi ? tint : '#fff', border: nd.hi ? accent : soft, bw: nd.hi ? '2px' : '1.5px', tc: nd.hi ? hiTitle : '#222'
+            }))
+          }));
+          const minW = cols.reduce((a, c) => a + c.w + (c.arrow ? 36 : 0), 0);
+          return {
+            title: dg.title, intro: dg.intro, cols, minW, accent, tint, mark, quoteBg, soft,
+            vertical: !!dg.vertical, horizontal: !dg.vertical,
+            hasLoop: !!dg.loop, loop: dg.loop || '', cycle: !!dg.cycle, note: !dg.cycle && !!dg.loop,
+            hasLegend: !!dg.legend, hasStatement: !!dg.statement, statement: dg.statement || ''
+          };
+        });
+      })(),
+      ...(() => {
+        // The URECA framework, drawn as pixels: one question widening into pillars,
+        // considerations and criteria, then the shape of the financial model.
+        const PILLARS = [
+          { name: 'Policy', color: '#1A8FDB', cons: 4, crit: 8 },
+          { name: 'Herders', color: '#16A043', cons: 4, crit: 9 },
+          { name: 'Data and monitoring', color: '#00A0A8', cons: 6, crit: 11 },
+          { name: 'Finance', color: '#E63B57', cons: 4, crit: 6 },
+          { name: 'Governance', color: '#C9962B', cons: 3, crit: 6 },
+          { name: 'Ecology', color: '#8DB600', cons: 4, crit: 6 }
+        ];
+        let k = 0;
+        const cells = (n, color, row) => Array.from({ length: n }, () => ({ color, delay: row * 260 + (k++) * 12 }));
+        const mmRows = [
+          { label: '1 question', size: 22, gap: 10, groups: [{ cells: cells(1, '#2b2b2b', 0) }] },
+          { label: '6 pillars', size: 20, gap: 10, groups: PILLARS.map((pl) => ({ cells: cells(1, pl.color, 1) })) },
+          { label: '25 considerations', size: 14, gap: 12, groups: PILLARS.map((pl) => ({ cells: cells(pl.cons, pl.color, 2) })) },
+          { label: '46 criteria', size: 10, gap: 12, groups: PILLARS.map((pl) => ({ cells: cells(pl.crit, pl.color, 3) })) },
+          { label: 'each scored from 1 to 5', size: 18, gap: 10, groups: [{ cells: ['#E8E8E8', '#C9C9C9', '#9E9E9E', '#6E6E6E', '#2b2b2b'].map((c, n) => ({ color: c, delay: 4 * 260 + n * 60 })) }] }
+        ];
+        const fin = ['Credits', 'Issuable', 'Revenue', 'Net', 'Herders'];
+        const mmWaterfall = [9, 8, 7, 5, 4].map((h, n) => ({ label: fin[n], cells: Array.from({ length: h }, (_, j) => ({ color: css(mix(hex('#16A043'), [255, 255, 255], 0.15 + 0.12 * n)), delay: 1400 + n * 120 + j * 25 })) }));
+        const mmHeat = Array.from({ length: 5 }, (_, r) => ({ cells: Array.from({ length: 5 }, (_, c) => ({ color: css(mix([255, 255, 255], hex('#16A043'), Math.min(1, ((4 - r) + c) / 8 * 0.9 + 0.08))), delay: 1600 + (r + c) * 40 })) }));
+        return { mmRows, mmLegend: PILLARS, mmWaterfall, mmHeat };
+      })(),
       pageParts: (() => {
         if (!pageProject || !pageProject.parts) return [];
         const ks = pageProject.sets.split('');
@@ -1097,8 +1458,11 @@ const root = document.getElementById('app');
 const view = (v) => html`<div @click=${v.onPageClick} style="min-height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #000; font-size: 16px; line-height: 1.5">
 
 <header style="display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 16px; padding: 20px 6vw">
-<nav aria-label="Main" style="display: flex; align-items: center; gap: 28px">
+<nav aria-label="Main" style="display: flex; align-items: center; gap: 14px">
 ${(v.navItems || []).map((n) => html`
+${(n.sep) ? html`
+<span aria-hidden="true" style="color: #c8c8c8; font-size: 15px">|</span>
+` : nothing}
 <button type="button" @click=${n.go} style="min-height: 44px; padding: 0; background: transparent; border: none; cursor: pointer; font-size: 15px; color: ${n.color}; text-decoration: ${n.deco}; text-underline-offset: 6px">${n.name}</button>
 `)}
 <button type="button" aria-pressed="${v.soundPressed}" aria-label="${v.soundLabel}" @click=${v.toggleSound} style="min-height: 44px; min-width: 44px; padding: 0; background: transparent; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #5f5f5f">
@@ -1149,7 +1513,7 @@ ${(v.dots || []).map((d) => html`
 
 ${(v.panelAbout) ? html`
 <div style="display: flex; flex-direction: column; gap: 28px">
-<h1 style="margin: 0; font-size: 44px; font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; max-width: 20ch">Anujin is a design researcher working toward responsible, lasting business models for climate and livelihoods.</h1>
+<h1 style="margin: 0; font-size: 44px; font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; max-width: 20ch">Anujin is a design researcher working toward <span style="text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px">responsible, lasting business models</span> for climate and livelihoods.</h1>
 </div>
 ` : nothing}
 
@@ -1201,9 +1565,6 @@ ${(v.pNoHero) ? html`
 ${(v.isPreview) ? html`
 ` : nothing}
 
-${(v.showBack) ? html`
-<button type="button" aria-label="Back" @click=${v.clearSel} style="align-self: flex-start; width: 44px; height: 44px; margin-left: -10px; padding: 0; background: transparent; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #2b2b2b"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6px; stroke-linecap: round; stroke-linejoin: round"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
-` : nothing}
 
 </div>
 </div>
@@ -1215,6 +1576,15 @@ ${(v.showAboutPage) ? html`
 <h1 style="margin: 0; text-align: center; font-size: 44px; font-weight: 500; line-height: 1.1">About me</h1>
 <p style="margin: 0 auto 8px; max-width: 62ch; text-align: center; font-size: 18px; line-height: 1.6; color: #333">I’m Anujin Naranbaatar, an engineer who studies Design at the Stanford d.school, in the Human and Stakeholder Research track with a focus on the Planet domain.</p>
 
+<div aria-live="polite" style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+<span style="font-size: 14px; color: #444">Getting to know me: <strong style="font-weight: 600; color: #000">${v.knowPct}%</strong></span>
+<div aria-hidden="true" style="display: flex; gap: 4px">
+${(v.knowSegs || []).map((sg) => html`
+<span style="width: 30px; height: 10px; background: ${sg.color}; transition: background 300ms"></span>
+`)}
+</div>
+</div>
+
 <div class="about-stage">
 ${(v.aboutLines || []).map((ln) => html`
 <svg class="about-line" aria-hidden="true" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid meet"><polyline points="${ln.pts}" style="fill: none; stroke: ${ln.color}; stroke-width: 1.2px; stroke-dasharray: ${ln.dash}; vector-effect: non-scaling-stroke; transition: stroke 300ms"></polyline><circle cx="${ln.fx}" cy="${ln.fy}" r="4" style="fill: ${ln.color}; transition: fill 300ms"></circle></svg>
@@ -1223,7 +1593,7 @@ ${(v.aboutLines || []).map((ln) => html`
 <div class="about-portrait" data-keep="portrait" @mousemove=${v.onPortraitMove} @mouseleave=${v.onPortraitLeave}>
 <div aria-hidden="true" style="position: absolute; inset: 0; display: grid; grid-template-columns: repeat(28, minmax(0, 1fr)); grid-template-rows: repeat(36, minmax(0, 1fr)); pointer-events: none">
 ${(v.portrait || []).map((px) => html`
-<div class="tile" style="background-color: ${px.c}; transition-delay: ${px.d}ms"></div>
+<div class="tile ${px.cls}" style="background-color: ${px.c}; transition-delay: ${px.d}ms"></div>
 `)}
 </div>
 <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; mix-blend-mode: soft-light; opacity: 0.6"><rect width="100%" height="100%" filter="url(#paper2)"></rect></svg>
@@ -1233,9 +1603,9 @@ ${(v.portrait || []).map((px) => html`
 ${(v.aboutRows || []).map((ar) => html`
 <div class="about-card" @mouseenter=${ar.enter} @mouseleave=${ar.leave} style="top: ${ar.top}%; left: ${ar.left}; right: ${ar.right}; text-align: ${ar.align}">
 <button type="button" class="ab-head" aria-expanded="${ar.expanded}" @focus=${ar.enter} @blur=${ar.leave} @click=${ar.pick} style="width: 100%; display: flex; flex-direction: ${ar.dir}; justify-content: flex-start; align-items: center; gap: 10px; min-height: 40px; padding: 4px 0; background: transparent; border: none; cursor: pointer; text-align: inherit">
-<span style="flex: none; width: 12px; height: 12px; background: ${ar.color}"></span>
-<span style="flex: none; font-size: 13px; color: #6b6b6b">${ar.part}</span>
-<span style="font-size: 17px; font-weight: ${ar.weight}">${ar.title}</span>
+<span style="flex: none; width: 12px; height: 12px; background: ${ar.sq}; transition: background 300ms"></span>
+<span style="flex: none; font-size: 13px; color: ${ar.partColor}; transition: color 300ms">${ar.part}</span>
+<span style="font-size: 17px; font-weight: ${ar.weight}; color: ${ar.titleColor}; transition: color 300ms">${ar.title}</span>
 </button>
 ${(ar.open) ? html`
 <div style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5; color: #333">
@@ -1249,11 +1619,14 @@ ${(ar.hasList) ? html`
 `)}
 </div>
 
+${(v.canStartOver) ? html`
+<button type="button" @click=${v.startOver} style="align-self: center; min-height: 40px; padding: 0 16px; background: #fff; border: 1px solid #c8c8c8; cursor: pointer; font-size: 14px; color: #333">Start over</button>
+` : nothing}
 
 <svg aria-hidden="true" width="0" height="0" style="position: absolute"><defs><filter id="pencil2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="wob"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="wob" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="shaky"></feDisplacementMap><feTurbulence type="fractalNoise" baseFrequency="2.6" numOctaves="1" seed="11" result="grain"></feTurbulence><feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.6 0 0 0 -0.35" result="grainAlpha"></feColorMatrix><feComposite in="shaky" in2="grainAlpha" operator="in"></feComposite></filter></defs></svg>
 
 ${(v.belowInsights) ? html`
-<section style="width: 100%; max-width: 1200px; margin: 72px auto 0; padding-top: 56px; border-top: 1px solid #e3e3e3; display: flex; flex-direction: column; gap: 32px">
+<section data-below="1" class="section-in" style="width: 100%; max-width: 1200px; margin: 72px auto 0; padding-top: 56px; border-top: 1px solid #e3e3e3; display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 8px; max-width: 60ch">
 <span style="font-size: 13px; color: #6b6b6b">What I love</span>
 <h2 style="margin: 0; font-size: 32px; font-weight: 500; line-height: 1.2">Ideas I keep coming back to</h2>
@@ -1286,9 +1659,8 @@ ${(fc.isCard) ? html`
 </button>
 ` : nothing}
 ${(fc.isQuote) ? html`
-<figure class="heart-cursor" style="position: relative; height: 260px; margin: 0">
-<div class="pxframe"></div>
-<div class="pxinner" style="display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 18px 20px">
+<figure class="heart-cursor" style="position: relative; height: 260px; margin: 0; rotate: ${fc.tilt}deg">
+<div style="position: absolute; inset: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 22px 22px; background: #FFF4C2; box-shadow: 0 1px 2px rgba(0,0,0,0.08), 0 8px 18px -10px rgba(120,90,0,0.35)">
 <blockquote style="margin: 0; font-family: 'Reenie Beanie', 'Bradley Hand', 'Segoe Print', cursive; font-size: 26px; line-height: 1.05; color: #2b2b2b; filter: url(#pencil2)">“${fc.text}”</blockquote>
 <figcaption style="font-size: 14px; color: #555">${fc.who}</figcaption>
 </div>
@@ -1300,7 +1672,7 @@ ${(fc.isQuote) ? html`
 ` : nothing}
 
 ${(v.belowPhotos) ? html`
-<section style="width: 100%; max-width: 1200px; margin: 72px auto 0; padding-top: 56px; border-top: 1px solid #e3e3e3; display: flex; flex-direction: column; gap: 28px">
+<section data-below="1" class="section-in" style="width: 100%; max-width: 1200px; margin: 72px auto 0; padding-top: 56px; border-top: 1px solid #e3e3e3; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 8px; max-width: 60ch">
 <span style="font-size: 13px; color: #6b6b6b">Expression</span>
 <h2 style="margin: 0; font-size: 32px; font-weight: 500; line-height: 1.2">Through my lens</h2>
@@ -1388,19 +1760,59 @@ ${(v.exprWriting) ? html`
 </section>
 ` : nothing}
 
+${(v.belowCuriosity) ? html`
+<section data-below="1" class="section-in" style="width: 100%; max-width: 1200px; margin: 72px auto 0; padding-top: 56px; border-top: 1px solid #e3e3e3; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 60ch">
+<span style="font-size: 13px; color: #6b6b6b">Curiosity</span>
+<h2 style="margin: 0; font-size: 32px; font-weight: 500; line-height: 1.2">What I want to learn next</h2>
+</div>
+<div class="todo-wrap">
+<div style="width: 100%; max-width: 620px; box-sizing: border-box; padding: 26px 32px 30px 72px; rotate: -0.6deg; background-color: #FFFDF6; background-image: linear-gradient(to right, transparent 52px, #F2A9A9 52px, #F2A9A9 53px, transparent 53px), repeating-linear-gradient(to bottom, transparent 0, transparent 47px, #E6E2D9 47px, #E6E2D9 48px); background-position: 0 0, 0 10px; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 10px 24px -14px rgba(0,0,0,0.25)">
+<p style="margin: 0; height: 48px; display: flex; align-items: flex-end; padding-bottom: 6px; box-sizing: border-box; font-family: 'Reenie Beanie', 'Bradley Hand', 'Segoe Print', cursive; font-size: 32px; line-height: 1; color: #2b2b2b; filter: url(#pencil2)">To learn:</p>
+${(v.todoItems || []).map((td) => html`
+<div style="display: flex; align-items: flex-end; gap: 14px; height: 48px; padding-bottom: 8px; box-sizing: border-box">
+<span aria-hidden="true" style="flex: none; width: 18px; height: 18px; box-sizing: border-box; border: 2px solid #2b2b2b; border-radius: 2px; translate: 0 -3px; filter: url(#pencil2)"></span>
+<span style="font-family: 'Reenie Beanie', 'Bradley Hand', 'Segoe Print', cursive; font-size: 29px; line-height: 1; color: #2b2b2b; filter: url(#pencil2)">${td.t}</span>
+</div>
+`)}
+</div>
+<div class="todo-notes">
+<span class="tn" aria-hidden="true" style="top: 26px; left: calc(100% + 32px); rotate: 5deg; transition-delay: 0ms">Teach me?</span>
+<span class="tn" aria-hidden="true" style="top: 128px; left: calc(100% + 56px); rotate: -3deg; transition-delay: 120ms">I’ll be a really good student</span>
+<a class="tn" href="mailto:anujin@stanford.edu?subject=Something%20you%20should%20learn" style="top: 236px; left: calc(100% + 24px); rotate: 2deg; transition-delay: 240ms; color: #6f6f6f; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px">Send me anything you know</a>
+<span class="tn" aria-hidden="true" style="top: 318px; left: calc(100% + 92px); rotate: -6deg; transition-delay: 360ms">(promise!)</span>
+</div>
+</div>
+<div style="width: 100%; max-width: 880px; display: flex; flex-direction: column; gap: 22px; margin-top: 20px; padding-top: 28px; border-top: 1px solid #e3e3e3">
+<span style="font-size: 13px; color: #6b6b6b">Know something I should learn? Fill in the blanks :))</span>
+<p class="madlib" style="margin: 0; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.9; color: #222">${(v.tipSegs || []).map((sg) => html`${(sg.isText) ? html`<span style="color: ${sg.color}; transition: color 0.8s ease ${sg.delay}ms">${sg.t}</span>` : nothing}${(sg.isName) ? html`<input id="tip-name" type="text" aria-label="Your name" placeholder="your name" @input=${v.onTipName} style="--c: ${sg.c}; min-width: 7ch; field-sizing: content; max-width: 100%; padding: 0 2px; border: none; border-bottom: 1.5px solid #2b2b2b; border-radius: 0; background: transparent; font: inherit">` : nothing}${(sg.isTopic) ? html`<input id="tip-topic" type="text" aria-label="A topic I should learn about" placeholder="a topic" @input=${v.onTipInput} style="--c: ${sg.c}; min-width: 8ch; field-sizing: content; max-width: 100%; padding: 0 2px; border: none; border-bottom: 1.5px solid #2b2b2b; border-radius: 0; background: transparent; font: inherit">` : nothing}${(sg.isKind) ? html`<select id="tip-kind" aria-label="What kind of recommendation" @change=${v.onTipKind} style="--c: ${sg.c}; max-width: 100%; padding: 0 2px; border: none; border-bottom: ${sg.kindLine}; border-radius: 0; background: transparent; font: inherit; font-weight: ${sg.kindWeight}; color: ${sg.kindColor}; cursor: pointer; transition: color 0.6s ease, border-color 0.6s ease"><option value="">pick one</option><option value="a book">a book</option><option value="an article">an article</option><option value="a person">a person</option><option value="a video">a video</option><option value="a course">a course</option><option value="a place">a place</option></select>` : nothing}${(sg.isLink) ? html`<input id="tip-link" type="text" aria-label="Title or link" placeholder="a title or link" @input=${v.onTipLink} style="--c: ${sg.c}; min-width: 10ch; field-sizing: content; max-width: 100%; padding: 0 2px; border: none; border-bottom: 1.5px solid #2b2b2b; border-radius: 0; background: transparent; font: inherit">` : nothing}${(sg.isEmail) ? html`<input id="tip-email" type="email" aria-label="Your email, optional" placeholder="email (optional)" @input=${v.onTipEmail} style="--c: ${sg.c}; min-width: 11ch; field-sizing: content; max-width: 100%; padding: 0 2px; border: none; border-bottom: 1.5px solid #2b2b2b; border-radius: 0; background: transparent; font: inherit">` : nothing}`)}</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
+<button type="button" @click=${v.sendTip} style="min-height: 44px; padding: 0 22px; background: ${v.tipBtnBg}; color: #fff; border: none; border-radius: 999px; cursor: pointer; font-size: 15px; transition: background 0.4s ease">${v.tipBtnLabel}</button>
+${(v.tipMsgShow) ? html`
+<span role="status" style="font-size: 14px; color: ${v.tipMsgColor}">${v.tipMsg}</span>
+` : nothing}
+</div>
+</div>
+</section>
+` : nothing}
+
 ${(v.belowLearning) ? html`
-<section style="width: 100%; max-width: 1200px; margin: 72px auto 0; padding-top: 56px; border-top: 1px solid #e3e3e3; display: flex; flex-direction: column; gap: 32px">
+<section data-below="1" class="section-in" style="width: 100%; max-width: 1200px; margin: 72px auto 0; padding-top: 56px; border-top: 1px solid #e3e3e3; display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 8px; max-width: 60ch">
 <span style="font-size: 13px; color: #6b6b6b">Learning</span>
 <h2 style="margin: 0; font-size: 32px; font-weight: 500; line-height: 1.2">What I’m studying at Stanford</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #444">My work from these classes is on its way. Projects will be added here soon.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px">
 ${(v.learningItems || []).map((lr) => html`
 <div style="position: relative; height: 150px">
 <div class="pxframe"></div>
-<div class="pxinner" style="display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 18px 20px">
+<div class="pxinner" style="display: flex; flex-direction: column; justify-content: space-between; gap: 6px; padding: 18px 20px">
+<span style="align-self: flex-start; padding: 3px 8px; background: #F2F2F2; font-size: 12px; color: #555">Coming soon</span>
+<span style="display: flex; flex-direction: column; gap: 6px">
 <span style="font-size: 12px; color: #6b6b6b">${lr.num}</span>
 <span style="font-size: 20px; font-weight: 600; line-height: 1.2">${lr.name}</span>
+</span>
 </div>
 </div>
 `)}
@@ -1464,12 +1876,33 @@ ${(v.pageTags || []).map((t) => html`
 `)}
 </div>
 <p style="margin: 0; font-size: 16px; color: #555">${v.pageName}</p>
-<h1 style="margin: 0; font-size: clamp(34px, 3.4vw, 54px); font-weight: 500; line-height: 1.1; letter-spacing: -0.015em; max-width: 26ch">${v.pageTitle}</h1>
-</div>
-<div style="flex: 0 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 4px; font-size: 16px">
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #6b6b6b">Role</span><span>${v.pageRole}</span></div>
+<h1 style="margin: 0; font-size: clamp(30px, 2.8vw, 44px); font-weight: 500; line-height: 1.15; letter-spacing: -0.01em; max-width: 34ch">${v.pageTitle}</h1>
 </div>
 </div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 24px 32px; padding: 26px 0 6px; border-top: 1px dashed #d6d6d6">
+${(v.pageMeta || []).map((mt) => html`
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8f8f8f">${mt.label}</span>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 17px; line-height: 1.35; color: #111">
+${(mt.items || []).map((it) => html`
+<span>${it}</span>
+`)}
+</div>
+</div>
+`)}
+</div>
+
+${(v.hasImpact) ? html`
+<div style="display: flex; flex-wrap: wrap; gap: 16px 80px; padding-top: 28px; border-top: 1px solid #e3e3e3">
+<h2 style="flex: 1 1 220px; margin: 0; font-size: 22px; font-weight: 500">${v.impactTitle}</h2>
+<ul style="flex: 999 1 560px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; max-width: 68ch">
+${(v.pageImpact || []).map((im) => html`
+<li style="display: flex; gap: 14px; align-items: baseline; font-size: 19px; line-height: 1.5; color: #222"><span style="flex: none; width: 10px; height: 10px; background: ${im.color}; translate: 0 -2px"></span><span>${im.text}</span></li>
+`)}
+</ul>
+</div>
+` : nothing}
 
 ${(v.pageHasHero) ? html`
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
@@ -1493,6 +1926,131 @@ ${(sec.ps || []).map((para) => html`
 </div>
 </div>
 `)}
+
+${(v.pageDiagrams || []).map((dg) => html`
+<div style="display: flex; flex-direction: column; gap: 24px; padding-top: 28px; border-top: 1px solid #e3e3e3">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 80px">
+<h2 style="flex: 1 1 220px; margin: 0; font-size: 22px; font-weight: 500">${dg.title}</h2>
+<p style="flex: 999 1 560px; min-width: 0; margin: 0; font-size: 19px; line-height: 1.6; color: #333; max-width: 68ch">${dg.intro}</p>
+</div>
+${(dg.horizontal) ? html`
+<div style="overflow-x: auto; padding-bottom: 4px">
+<div style="display: flex; align-items: center; min-width: ${dg.minW}px">
+${(dg.cols || []).map((col) => html`
+<div style="display: flex; align-items: center">
+${(col.arrow) ? html`
+<svg aria-hidden="true" viewBox="0 0 36 12" style="flex: none; width: 36px; height: 12px"><path d="M3 6 H30 M25 1.5 L31 6 L25 10.5" style="fill: none; stroke: ${col.accent}; stroke-width: 1.6px; stroke-linecap: round; stroke-linejoin: round"></path></svg>
+` : nothing}
+<div style="display: flex; flex-direction: column; gap: 8px; width: ${col.w}px">
+<span style="font-size: 12px; color: #6b6b6b">${col.label}</span>
+${(col.nodes || []).map((nd) => html`
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; background: ${nd.bg}; border: ${nd.bw} solid ${nd.border}; color: #222">
+<span style="font-size: 14px; font-weight: 600; line-height: 1.3; color: ${nd.tc}">${nd.t}</span>
+${(nd.hasD) ? html`
+<span style="font-size: 12.5px; line-height: 1.45; color: #5f5f5f">${nd.d}</span>
+` : nothing}
+${(nd.hasInsight) ? html`
+<p style="margin: 0; font-size: 12.5px; line-height: 1.5; font-weight: 600"><span style="background: ${nd.mark}; box-decoration-break: clone; padding: 1px 3px">${nd.insight}</span></p>
+` : nothing}
+${(nd.quotes || []).map((qt) => html`
+<p style="margin: 0; padding: 6px 8px; background: ${nd.qbg}; font-size: 12px; line-height: 1.45; font-style: italic; color: #333">“${qt.q}” <span style="font-style: normal; font-weight: 600">${qt.who}</span></p>
+`)}
+${(nd.hasResearch) ? html`
+<p style="margin: 0; padding: 6px 8px; border: 1px dashed ${nd.border}; background: #fff; font-size: 12px; line-height: 1.45; color: #333">${nd.research}</p>
+` : nothing}
+</div>
+`)}
+</div>
+</div>
+`)}
+</div>
+</div>
+` : nothing}
+${(dg.vertical) ? html`
+${(dg.hasLegend) ? html`
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: #444">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 10px; background: ${dg.mark}"></span>Our insight</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 10px; background: ${dg.quoteBg}"></span>Artisans’ words</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 10px; box-sizing: border-box; border: 1px dashed ${dg.soft}"></span>Research</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 10px; box-sizing: border-box; border: 2px solid ${dg.accent}; background: ${dg.tint}"></span>Core problem</span>
+</div>
+` : nothing}
+<div style="display: flex; flex-direction: column">
+${(dg.cols || []).map((col) => html`
+${(col.arrow) ? html`
+<div style="display: flex; padding: 4px 0 4px 150px"><svg aria-hidden="true" viewBox="0 0 12 26" style="width: 12px; height: 24px"><path d="M6 2 V22 M1.5 17 L6 23 L10.5 17" style="fill: none; stroke: ${col.accent}; stroke-width: 1.6px; stroke-linecap: round; stroke-linejoin: round"></path></svg></div>
+` : nothing}
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: flex-start">
+<span style="flex: 0 0 120px; padding-top: 11px; font-size: 13px; font-weight: 600; color: ${col.accent}">${col.label}</span>
+<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px">
+${(col.nodes || []).map((nd) => html`
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; background: ${nd.bg}; border: ${nd.bw} solid ${nd.border}; color: #222">
+<span style="font-size: 14px; font-weight: 600; line-height: 1.3; color: ${nd.tc}">${nd.t}</span>
+${(nd.hasD) ? html`
+<span style="font-size: 12.5px; line-height: 1.45; color: #5f5f5f">${nd.d}</span>
+` : nothing}
+${(nd.hasInsight) ? html`
+<p style="margin: 0; font-size: 12.5px; line-height: 1.5; font-weight: 600"><span style="background: ${nd.mark}; box-decoration-break: clone; padding: 1px 3px">${nd.insight}</span></p>
+` : nothing}
+${(nd.quotes || []).map((qt) => html`
+<p style="margin: 0; padding: 6px 8px; background: ${nd.qbg}; font-size: 12px; line-height: 1.45; font-style: italic; color: #333">“${qt.q}” <span style="font-style: normal; font-weight: 600">${qt.who}</span></p>
+`)}
+${(nd.hasResearch) ? html`
+<p style="margin: 0; padding: 6px 8px; border: 1px dashed ${nd.border}; background: #fff; font-size: 12px; line-height: 1.45; color: #333">${nd.research}</p>
+` : nothing}
+</div>
+`)}
+</div>
+</div>
+`)}
+</div>
+` : nothing}
+${(dg.cycle) ? html`
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: ${dg.tint}; color: #222; font-size: 15px">
+<svg aria-hidden="true" viewBox="0 0 20 20" style="flex: none; width: 20px; height: 20px"><path d="M16 10a6 6 0 1 1-1.8-4.3 M16 3v4h-4" style="fill: none; stroke: ${dg.accent}; stroke-width: 1.8px; stroke-linecap: round; stroke-linejoin: round"></path></svg>
+<span>${dg.loop}</span>
+</div>
+` : nothing}
+${(dg.note) ? html`
+<p style="margin: 0; font-size: 14px; color: #555">${dg.loop}</p>
+` : nothing}
+${(dg.hasStatement) ? html`
+<p style="margin: 0; padding: 14px 18px; border: 2px solid ${dg.accent}; background: ${dg.tint}; font-size: 16px; line-height: 1.55; color: #222"><strong style="font-weight: 600">Problem statement:</strong> ${dg.statement}</p>
+` : nothing}
+</div>
+`)}
+
+${(v.hasMethodMap) ? html`
+<div style="display: flex; flex-direction: column; gap: 32px; padding-top: 28px; border-top: 1px solid #e3e3e3">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 80px">
+<h2 style="flex: 1 1 220px; margin: 0; font-size: 22px; font-weight: 500">How the framework is built</h2>
+<p style="flex: 999 1 560px; min-width: 0; margin: 0; font-size: 19px; line-height: 1.6; color: #333; max-width: 68ch">One question, broken down until every part could be tested against evidence. Each square is one piece of the framework.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; justify-content: center">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; align-items: center; gap: 18px">
+${(v.mmRows || []).map((row) => html`
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: ${row.gap}px">
+${(row.groups || []).map((g) => html`
+<div style="display: flex; gap: 3px">
+${(g.cells || []).map((c) => html`
+<span class="mm-cell" style="width: ${row.size}px; height: ${row.size}px; background: ${c.color}; animation-delay: ${c.delay}ms"></span>
+`)}
+</div>
+`)}
+</div>
+<span style="font-size: 14px; color: #444">${row.label}</span>
+</div>
+`)}
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-top: 4px">
+${(v.mmLegend || []).map((lg) => html`
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; color: #555"><span style="width: 10px; height: 10px; background: ${lg.color}"></span>${lg.name}</span>
+`)}
+</div>
+</div>
+</div>
+</div>
+` : nothing}
 
 ${(v.hasThinking) ? html`
 <div style="display: flex; flex-direction: column; gap: 28px">
@@ -1549,6 +2107,19 @@ ${(pt.steps || []).map((stp) => html`
 </div>
 </div>
 `)}
+
+${(v.hasResult) ? html`
+<div style="display: flex; flex-wrap: wrap; gap: 16px 80px; padding-top: 32px; border-top: 1px solid #e3e3e3">
+<h2 style="flex: 1 1 220px; margin: 0; font-size: 22px; font-weight: 500">${v.resultTitle}</h2>
+<p style="flex: 999 1 560px; min-width: 0; margin: 0; font-size: 21px; line-height: 1.55; color: #222; max-width: 60ch">${v.pageResult}</p>
+${(v.resultHasImg) ? html`
+<figure style="flex: 1 1 100%; max-width: 560px; margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px">
+<img src="${v.resultImg}" alt="${v.resultImgAlt}" loading="lazy" style="display: block; width: 100%; height: auto">
+<figcaption style="font-size: 13px; color: #6b6b6b">${v.resultImgCap}</figcaption>
+</figure>
+` : nothing}
+</div>
+` : nothing}
 
 ${(v.hasLinks) ? html`
 <div style="display: flex; flex-wrap: wrap; gap: 16px 80px">

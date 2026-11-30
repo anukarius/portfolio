@@ -9,8 +9,8 @@
 <meta property="og:description" content="Design researcher working toward responsible, lasting business models for climate and livelihoods.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 3' shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='2' height='2' fill='%23E63B57'/%3E%3Crect x='1' y='0' width='2' height='2' fill='%231A8FDB' fill-opacity='.85'/%3E%3Crect x='0.5' y='1' width='2' height='2' fill='%2316A043' fill-opacity='.8'/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&amp;display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Reenie Beanie';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/reenie-beanie.woff2) format('woff2')}
 body{margin:0;background:#fff}
 a{color:#000}a:hover{color:#555}
 button{font:inherit;color:inherit}
@@ -26,6 +26,28 @@ button:focus-visible{outline:2px solid #000;outline-offset:2px}
 .fl2{animation:fl2 4.6s ease-in-out infinite}
 .fl3{animation:fl3 5.4s ease-in-out infinite}
 .tile{transition:background-color .3s linear}
+@keyframes sectionIn{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+.section-in{animation:sectionIn .6s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){.section-in{animation:none}}
+/* A feature comes to life when it's filled in: most jump, the heart beats, the hands wave */
+@keyframes bJump{0%,100%{translate:0 0}35%{translate:0 -90%}65%{translate:0 15%}}
+@keyframes bBeat{0%,100%{scale:1}20%{scale:1.22}40%{scale:1}60%{scale:1.15}}
+@keyframes bWave{0%,100%{translate:0 0}25%{translate:-50% 0}75%{translate:50% 0}}
+.bump-jump{animation:bJump .6s cubic-bezier(.3,.7,.4,1)}
+.bump-beat{animation:bBeat .8s ease-in-out}
+.bump-wave{animation:bWave .45s ease-in-out 2}
+@media (prefers-reduced-motion: reduce){.bump-jump,.bump-beat,.bump-wave{animation:none}}
+.todo-wrap{position:relative;width:100%;max-width:620px}
+.madlib input{color:var(--c);font-weight:600;caret-color:var(--c);transition:border-color .6s ease,color .6s ease}
+.madlib input::placeholder{color:#a8a8a8;font-weight:400}
+.madlib input:focus,.madlib input:not(:placeholder-shown){border-bottom-color:var(--c) !important;border-bottom-width:2.5px !important}
+.madlib select:focus{outline-offset:4px}
+.tn{position:absolute;font-family:'Reenie Beanie','Bradley Hand','Segoe Print',cursive;font-size:27px;line-height:1;color:#8f8f8f;white-space:nowrap;opacity:0;translate:0 8px;pointer-events:none;filter:url(#pencil2);transition:opacity .4s ease,translate .4s ease}
+.todo-wrap:hover .tn,.todo-wrap:focus-within .tn{opacity:1;translate:0 0;pointer-events:auto}
+@media (max-width: 1000px){.todo-notes{display:flex;flex-direction:column;gap:8px;padding:16px 0 0 24px}.tn{position:static;opacity:1;translate:none;pointer-events:auto}}
+@keyframes mmPop{from{scale:0}to{scale:1}}
+.mm-cell{display:block;animation:mmPop .35s cubic-bezier(.3,1.6,.5,1) both}
+@media (prefers-reduced-motion: reduce){.mm-cell{animation:none}}
 .flip{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.4,.1,.2,1)}
 .face{position:absolute;inset:0;box-sizing:border-box;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .face-back{transform:rotateY(180deg)}
@@ -36,7 +58,7 @@ button:focus-visible{outline:2px solid #000;outline-offset:2px}
 .pen-cursor,.pen-cursor *{cursor:url(images/cursor-pen.svg) 2 30, pointer}
 .mag-cursor,.mag-cursor *{cursor:url(images/cursor-magnifier.svg) 12 12, zoom-in}
 .heart-cursor,.heart-cursor *{cursor:url(images/cursor-heart.svg) 16 16, default}
-.about-stage{position:relative;width:100%;max-width:1200px;margin:0 auto;aspect-ratio:1000/520}
+.about-stage{position:relative;width:100%;max-width:760px;margin:0 auto;aspect-ratio:1000/520}
 .about-portrait{position:absolute;left:32%;width:36%;top:5.48%;height:89.04%}
 .about-card{position:absolute;width:30%;box-sizing:border-box}
 .about-line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
@@ -59,6 +81,6 @@ button:focus-visible{outline:2px solid #000;outline-offset:2px}
 <body>
 <div id="app"></div>
 <noscript><p style="font-family: system-ui, sans-serif; padding: 24px">This portfolio needs JavaScript to run.</p></noscript>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=202611300033"></script>
 </body>
 </html>
