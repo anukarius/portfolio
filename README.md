@@ -1,4 +1,4 @@
-# Anujin Naranbaatar — portfolio
+# Anujin Naranbaatar portfolio
 
 A static website. No build step: upload this folder as it is.
 
